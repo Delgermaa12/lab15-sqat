@@ -103,6 +103,12 @@ class CalculatorTest {
     }
 
     @Test
+    @DisplayName("percentOf: бутархай үр дүн")
+    void percentOfFractionalResult() {
+        assertEquals(33.3333, calc.percentOf(1, 3), 0.0001);
+    }
+
+    @Test
     @DisplayName("percentOf: 0 хуваарь")
     void percentOfZeroDenominator() {
         assertEquals(0.0, calc.percentOf(4, 0), 0.0001);
